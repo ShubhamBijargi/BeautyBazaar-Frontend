@@ -1,0 +1,6 @@
+@BeautyBazaar_HostAddress = http://localhost:5082
+
+GET {{BeautyBazaar_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,305 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BeautyBazaar\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|d:\\beautybazaar\\beautybazaar\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|solutionrelative:beautybazaar\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|d:\\beautybazaar\\beautybazaar\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|solutionrelative:beautybazaar\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|d:\\beautybazaar\\beautybazaar\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|solutionrelative:beautybazaar\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|d:\\beautybazaar\\beautybazaar\\repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|solutionrelative:beautybazaar\\repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|d:\\beautybazaar\\beautybazaar\\services\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|solutionrelative:beautybazaar\\services\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|d:\\beautybazaar\\beautybazaar\\dto\\category\\categoryresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|solutionrelative:beautybazaar\\dto\\category\\categoryresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|d:\\beautybazaar\\beautybazaar\\dto\\category\\createcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|solutionrelative:beautybazaar\\dto\\category\\createcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|d:\\beautybazaar\\beautybazaar\\dto\\product\\productresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|solutionrelative:beautybazaar\\dto\\product\\productresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|d:\\beautybazaar\\beautybazaar\\dto\\product\\updateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|solutionrelative:beautybazaar\\dto\\product\\updateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|d:\\beautybazaar\\beautybazaar\\dto\\product\\createproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|solutionrelative:beautybazaar\\dto\\product\\createproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|d:\\beautybazaar\\beautybazaar\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|solutionrelative:beautybazaar\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|d:\\beautybazaar\\beautybazaar\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|solutionrelative:beautybazaar\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|d:\\beautybazaar\\beautybazaar\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|solutionrelative:beautybazaar\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|d:\\beautybazaar\\beautybazaar\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|solutionrelative:beautybazaar\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|d:\\beautybazaar\\beautybazaar\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|solutionrelative:beautybazaar\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|d:\\beautybazaar\\beautybazaar\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|solutionrelative:beautybazaar\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|d:\\beautybazaar\\beautybazaar\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{209C4804-514A-CE42-C9C2-F9C7C2A4230D}|BeautyBazaar\\BeautyBazaar.csproj|solutionrelative:beautybazaar\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "D:\\BeautyBazaar\\BeautyBazaar\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "BeautyBazaar\\Controllers\\CategoryController.cs",
+              "ToolTip": "D:\\BeautyBazaar\\BeautyBazaar\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "BeautyBazaar\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAowGoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T07:16:02.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "D:\\BeautyBazaar\\BeautyBazaar\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "BeautyBazaar\\Services\\CategoryService.cs",
+              "ToolTip": "D:\\BeautyBazaar\\BeautyBazaar\\Services\\CategoryService.cs",
+              "RelativeToolTip": "BeautyBazaar\\Services\\CategoryService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T07:02:02.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "D:\\BeautyBazaar\\BeautyBazaar\\Services\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "BeautyBazaar\\Services\\ICategoryService.cs",
+              "ToolTip": "D:\\BeautyBazaar\\BeautyBazaar\\Services\\ICategoryService.cs",
+              "RelativeToolTip": "BeautyBazaar\\Services\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T07:01:16.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "D:\\BeautyBazaar\\BeautyBazaar\\Repositories\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "BeautyBazaar\\Repositories\\CategoryRepository.cs",
+              "ToolTip": "D:\\BeautyBazaar\\BeautyBazaar\\Repositories\\CategoryRepository.cs",
+              "RelativeToolTip": "BeautyBazaar\\Repositories\\CategoryRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwGgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T16:19:27.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoryResponseDto.cs",
+              "DocumentMoniker": "D:\\BeautyBazaar\\BeautyBazaar\\DTO\\Category\\CategoryResponseDto.cs",
+              "RelativeDocumentMoniker": "BeautyBazaar\\DTO\\Category\\CategoryResponseDto.cs",
+              "ToolTip": "D:\\BeautyBazaar\\BeautyBazaar\\DTO\\Category\\CategoryResponseDto.cs",
+              "RelativeToolTip": "BeautyBazaar\\DTO\\Category\\CategoryResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:49:31.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "D:\\BeautyBazaar\\BeautyBazaar\\Repositories\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "BeautyBazaar\\Repositories\\ICategoryRepository.cs",
+              "ToolTip": "D:\\BeautyBazaar\\BeautyBazaar\\Repositories\\ICategoryRepository.cs",
+              "RelativeToolTip": "BeautyBazaar\\Repositories\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T16:18:32.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreateCategoryDto.cs",
+              "DocumentMoniker": "D:\\BeautyBazaar\\BeautyBazaar\\DTO\\Category\\CreateCategoryDto.cs",
+              "RelativeDocumentMoniker": "BeautyBazaar\\DTO\\Category\\CreateCategoryDto.cs",
+              "ToolTip": "D:\\BeautyBazaar\\BeautyBazaar\\DTO\\Category\\CreateCategoryDto.cs",
+              "RelativeToolTip": "BeautyBazaar\\DTO\\Category\\CreateCategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:48:21.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductResponseDto.cs",
+              "DocumentMoniker": "D:\\BeautyBazaar\\BeautyBazaar\\DTO\\Product\\ProductResponseDto.cs",
+              "RelativeDocumentMoniker": "BeautyBazaar\\DTO\\Product\\ProductResponseDto.cs",
+              "ToolTip": "D:\\BeautyBazaar\\BeautyBazaar\\DTO\\Product\\ProductResponseDto.cs",
+              "RelativeToolTip": "BeautyBazaar\\DTO\\Product\\ProductResponseDto.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:36:08.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UpdateProductDto.cs",
+              "DocumentMoniker": "D:\\BeautyBazaar\\BeautyBazaar\\DTO\\Product\\UpdateProductDto.cs",
+              "RelativeDocumentMoniker": "BeautyBazaar\\DTO\\Product\\UpdateProductDto.cs",
+              "ToolTip": "D:\\BeautyBazaar\\BeautyBazaar\\DTO\\Product\\UpdateProductDto.cs",
+              "RelativeToolTip": "BeautyBazaar\\DTO\\Product\\UpdateProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:35:33.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateProductDto.cs",
+              "DocumentMoniker": "D:\\BeautyBazaar\\BeautyBazaar\\DTO\\Product\\CreateProductDto.cs",
+              "RelativeDocumentMoniker": "BeautyBazaar\\DTO\\Product\\CreateProductDto.cs",
+              "ToolTip": "D:\\BeautyBazaar\\BeautyBazaar\\DTO\\Product\\CreateProductDto.cs",
+              "RelativeToolTip": "BeautyBazaar\\DTO\\Product\\CreateProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:32:30.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\BeautyBazaar\\BeautyBazaar\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "BeautyBazaar\\Models\\Product.cs",
+              "ToolTip": "D:\\BeautyBazaar\\BeautyBazaar\\Models\\Product.cs",
+              "RelativeToolTip": "BeautyBazaar\\Models\\Product.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAkwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:26:52.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\BeautyBazaar\\BeautyBazaar\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "BeautyBazaar\\Models\\Category.cs",
+              "ToolTip": "D:\\BeautyBazaar\\BeautyBazaar\\Models\\Category.cs",
+              "RelativeToolTip": "BeautyBazaar\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:22:55.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\BeautyBazaar\\BeautyBazaar\\Program.cs",
+              "RelativeDocumentMoniker": "BeautyBazaar\\Program.cs",
+              "ToolTip": "D:\\BeautyBazaar\\BeautyBazaar\\Program.cs",
+              "RelativeToolTip": "BeautyBazaar\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwBcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T16:51:17.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\BeautyBazaar\\BeautyBazaar\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "BeautyBazaar\\Services\\IAuthService.cs",
+              "ToolTip": "D:\\BeautyBazaar\\BeautyBazaar\\Services\\IAuthService.cs",
+              "RelativeToolTip": "BeautyBazaar\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T16:18:29.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\BeautyBazaar\\BeautyBazaar\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "BeautyBazaar\\Services\\AuthService.cs",
+              "ToolTip": "D:\\BeautyBazaar\\BeautyBazaar\\Services\\AuthService.cs",
+              "RelativeToolTip": "BeautyBazaar\\Services\\AuthService.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAQwJIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T16:33:29.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\BeautyBazaar\\BeautyBazaar\\Models\\User.cs",
+              "RelativeDocumentMoniker": "BeautyBazaar\\Models\\User.cs",
+              "ToolTip": "D:\\BeautyBazaar\\BeautyBazaar\\Models\\User.cs",
+              "RelativeToolTip": "BeautyBazaar\\Models\\User.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T16:31:03.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\BeautyBazaar\\BeautyBazaar\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "BeautyBazaar\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\BeautyBazaar\\BeautyBazaar\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "BeautyBazaar\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T16:04:22.168Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
